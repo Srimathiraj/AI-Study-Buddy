@@ -1,0 +1,48 @@
+{
+  "course": "Computer Science Fundamentals",
+  "exam_date": "2026-05-15",
+  "topics": [
+    {
+      "name": "Introduction to Programming",
+      "pages": 45,
+      "priority": "high",
+      "completed": true
+    },
+    {
+      "name": "Data Structures",
+      "pages": 78,
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "name": "Algorithms",
+      "pages": 92,
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "name": "Object-Oriented Programming",
+      "pages": 65,
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "name": "Databases",
+      "pages": 55,
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "name": "Web Development Basics",
+      "pages": 40,
+      "priority": "low",
+      "completed": false
+    },
+    {
+      "name": "History",
+      "pages": 80,
+      "priority": "medium",
+      "completed": false
+    }
+  ]
+}
